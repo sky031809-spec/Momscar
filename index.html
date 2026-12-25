@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b2545">
+<meta name="description" content="맘스카크리닝 — 일산·고양 출장 에바크리닝, 유막제거 발수코팅, 실내세차. 100% 예약제.">
+<title>맘스카크리닝 | 일산 출장 에바크리닝·유막제거·실내세차</title>
+<style>
+/* ============================================================
+   맘스카크리닝 1페이지 — 룩 검토 (3가지)
+   1) 세차 베이의 물보라: 맑은 물빛 그라운드(#eaf6ff) 위에
+      클린 네이비(#0b2545) 가격 간판을 얹은 룩
+   2) 작업대 메뉴판: 먹색 판에 노란 분필로 쓴 가격 한 장 (어두운 단일 룩)
+   3) 세차 끝 종이 전단: 크림색 종이와 스티커 로고 (따뜻한 종이 룩)
+   선택: 1번. 브랜드 로고의 선명한 블루·화이트·노란 앞치마와 바로 이어지고,
+   "물빛 + 클린 네이비"라는 요청 방향에 맞으며, 가격은 어두운 간판에서
+   노란 숫자로 가장 또렷하게 읽히고, 사진 갤러리는 물빛 바탕에서 산뜻하게 빛난다.
+   라이트 모드는 세차 직후의 맑은 물빛, 다크 모드는 조명을 낮춘 밤의 세차 베이.
+   ============================================================ */
+
+:root{
+  --water:#eaf6ff;
+  --water-2:#d6ecff;
+  --paper:#ffffff;
+  --ink:#0f2743;
+  --ink-soft:#3d5878;
+  --line:#cfe2f5;
+  --blue:#0a63c9;
+  --blue-bright:#58b8ff;
+  --navy:#0b2545;
+  --navy-deep:#071c36;
+  --board:#0b2545;
+  --board-2:#123a69;
+  --board-ink:#ffffff;
+  --board-soft:#c4d9f0;
+  --sky:#86d0ff;
+  --yellow:#ffd84d;
+  --kakao:#fee500;
+  --kakao-ink:#191600;
+  --radius:18px;
+  --quickbar-h:76px;
+}
+
+@media (prefers-color-scheme: dark){
+  :root{
+    --water:#071b33;
+    --water-2:#0b2a4b;
+    --paper:#0d2a4a;
+    --ink:#eaf4ff;
+    --ink-soft:#a8c1dc;
+    --line:#1e4674;
+    --blue:#6fc2ff;
+    --navy:#06182f;
+    --navy-deep:#041224;
+    --board:#0f3159;
+    --board-2:#17406f;
+    --board-soft:#c4d9f0;
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:clip;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  overflow-x:clip;
+  background:var(--water);
+  color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  word-break:keep-all;
+  padding-bottom:calc(var(--quickbar-h) + env(safe-area-inset-bottom));
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+
+/* ---------- 상단 바 ---------- */
+.topbar{
+  position:absolute;top:0;left:0;right:0;z-index:3;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:calc(12px + env(safe-area-inset-top)) 18px 8px;
+  max-width:1040px;margin:0 auto;
+  color:#fff;
+}
+.topbar__brand{
+  font-family:"Do Hyeon","Pretendard",sans-serif;
+  font-size:19px;letter-spacing:.02em;
+}
+.topbar__badge{
+  font-size:13px;font-weight:700;letter-spacing:.02em;
+  color:var(--kakao);
+  border:1.5px solid rgba(255,216,77,.65);
+  border-radius:999px;padding:3px 12px;
+  line-height:1.5;
+}
+
+/* ---------- 히어로 ---------- */
+.hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(120% 70% at 82% 4%, rgba(94,190,255,.42) 0%, rgba(94,190,255,0) 55%),
+    linear-gradient(178deg, #0d5aa8 0%, #0c3f7c 30%, #0b2c52 62%, var(--board) 100%);
+  color:#fff;
+  padding:calc(64px + env(safe-area-inset-top)) 20px 34px;
+}
+.hero__water{
+  position:absolute;inset:0;pointer-events:none;color:#9fd8ff;
+}
+.hero__water svg{width:100%;height:100%;display:block}
+.hero__inner{
+  position:relative;z-index:1;
+  max-width:720px;margin:0 auto;
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+}
+.hero__logo{
+  width:136px;height:136px;object-fit:cover;
+  border-radius:26px;
+  box-shadow:0 10px 28px rgba(2,12,28,.45), 0 0 0 4px rgba(255,255,255,.14);
+  background:#fff;
+}
+.hero__title{
+  margin-top:18px;
+  font-family:"Do Hyeon","Pretendard",sans-serif;
+  font-weight:400;
+  font-size:clamp(34px,9vw,48px);
+  line-height:1.15;
+  letter-spacing:.01em;
+  text-shadow:0 2px 0 rgba(4,20,42,.35);
+}
+.hero__en{
+  margin-top:2px;
+  font-size:15px;font-weight:700;letter-spacing:.14em;
+  color:var(--sky);
+  text-transform:uppercase;
+}
+.hero__slogan{
+  margin-top:18px;
+  font-family:"Do Hyeon","Pretendard",sans-serif;
+  font-size:clamp(21px,5.6vw,28px);
+  line-height:1.45;
+  color:#fff;
+  max-width:22ch;
+}
+.hero__slogan em{
+  font-style:normal;
+  color:var(--yellow);
+}
+.hero__meta{
+  margin-top:20px;
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  gap:8px 10px;
+  font-size:15.5px;
+  color:#e4f1ff;
+}
+.hero__meta li{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;
+  padding:6px 14px;
+  line-height:1.4;
+}
+.hero__meta .pill{
+  color:var(--kakao);
+  border-color:rgba(255,216,77,.55);
+  font-weight:800;
+}
+.hero__meta svg{flex:none;width:17px;height:17px}
+
+.hero__cta{
+  margin-top:26px;
+  width:100%;
+  display:flex;
+  max-width:420px;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:58px;
+  padding:12px 20px;
+  border-radius:16px;
+  font-size:19px;
+  font-weight:800;
+  letter-spacing:-.01em;
+  text-decoration:none;
+  line-height:1.3;
+  transition:transform .12s ease, filter .12s ease;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn svg{flex:none;width:24px;height:24px}
+.btn:active{transform:translateY(2px) scale(.985);filter:brightness(.96)}
+.btn--kakao{
+  background:var(--kakao);color:var(--kakao-ink);
+  box-shadow:0 6px 0 #c9b400, 0 12px 24px rgba(0,0,0,.28);
+}
+.btn--kakao:active{box-shadow:0 3px 0 #c9b400, 0 6px 14px rgba(0,0,0,.28)}
+.hero__cta .btn{width:100%}
+
+/* ---------- 가격 간판 ---------- */
+.board{
+  background:var(--board);
+  color:var(--board-ink);
+  padding:22px 20px 10px;
+  position:relative;
+}
+.board__inner{max-width:720px;margin:0 auto}
+.sec-title{
+  font-family:"Do Hyeon","Pretendard",sans-serif;
+  font-weight:400;
+  font-size:clamp(28px,7vw,36px);
+  line-height:1.25;
+  letter-spacing:.01em;
+}
+.board .sec-title{text-align:center}
+.board .sec-title .swipe{
+  display:block;width:120px;height:10px;margin:8px auto 0;
+  color:var(--blue-bright);
+}
+.board__group{
+  margin-top:30px;
+}
+.board__group h3{
+  display:flex;align-items:center;gap:10px;
+  font-family:"Do Hyeon","Pretendard",sans-serif;
+  font-weight:400;
+  font-size:24px;
+  line-height:1.3;
+  color:var(--sky);
+  padding-bottom:10px;
+  border-bottom:2px solid rgba(134,208,255,.32);
+}
+.board__group h3::before{
+  content:"";flex:none;
+  width:10px;height:26px;border-radius:5px;
+  background:var(--blue-bright);
+}
+.rows li{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:baseline;
+  gap:6px 14px;
+  padding:15px 2px;
+  border-bottom:1.5px dashed rgba(160,200,240,.28);
+}
+.rows li:last-child{border-bottom:none}
+.rows__name{
+  font-size:18px;
+  font-weight:600;
+  line-height:1.45;
+  color:#ffffff;
+}
+.rows__name small{
+  font-size:15px;
+  font-weight:500;
+  color:var(--board-soft);
+}
+.rows__price{
+  font-family:"Do Hyeon","Pretendard",sans-serif;
+  font-size:22px;
+  line-height:1.2;
+  color:var(--yellow);
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+  text-align:right;
+}
+.board__notice{
+  margin-top:28px;
+  display:flex;gap:12px;align-items:flex-start;
+  background:var(--board-2);
+  border:1.5px dashed rgba(180,214,250,.45);
+  border-radius:var(--radius);
+  padding:16px 18px;
+  font-size:16px;
+  line-height:1.6;
+  color:#f2f8ff;
+}
+.board__notice svg{flex:none;width:24px;height:24px;margin-top:1px;color:var(--sky)}
+.board__notice ul{display:flex;flex-direction:column;gap:2px}
+.board__wave{
+  display:block;width:100%;height:38px;margin-top:22px;
+  color:var(--water);
+}
+.board__wave svg{display:block;width:100%;height:100%}
+
+/* ---------- 갤러리 ---------- */
+.gallery{
+  background:var(--water);
+  padding:14px 16px 46px;
+}
+.gallery__inner{max-width:980px;margin:0 auto}
+.gallery__head{
+  display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
+  gap:6px 16px;
+  margin-bottom:18px;
+  padding:0 4px;
+}
+.gallery .sec-title{color:var(--ink)}
+.gallery__hint{font-size:15px;color:var(--ink-soft)}
+.shots{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+.shot{
+  position:relative;display:block;width:100%;
+  padding:0;border:none;margin:0;
+  background:var(--water-2);
+  border-radius:16px;overflow:hidden;
+  cursor:zoom-in;
+  aspect-ratio:1/1;
+  -webkit-tap-highlight-color:transparent;
+  box-shadow:0 2px 10px rgba(11,37,69,.10);
+  transition:transform .14s ease, box-shadow .14s ease;
+}
+.shot:active{transform:scale(.985)}
+.shot--feature{
+  grid-column:1 / -1;
+  aspect-ratio:16/10;
+}
+.shot--wide-sm{
+  grid-column:1 / -1;
+  aspect-ratio:16/10;
+}
+.shot img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .25s ease;
+}
+.shot:hover img{transform:scale(1.03)}
+.shot__cap{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:28px 12px 10px;
+  background:linear-gradient(to top, rgba(5,20,40,.88) 0%, rgba(5,20,40,.55) 55%, rgba(5,20,40,0) 100%);
+  color:#fff;
+  font-size:14.5px;font-weight:700;line-height:1.4;
+  text-align:left;
+  text-shadow:0 1px 2px rgba(0,0,0,.5);
+}
+.shot__zoom{
+  position:absolute;top:10px;right:10px;
+  width:32px;height:32px;border-radius:50%;
+  display:grid;place-items:center;
+  background:rgba(7,28,54,.62);color:#fff;
+}
+.shot__zoom svg{width:17px;height:17px}
+
+/* ---------- 채널 ---------- */
+.channels{
+  background:var(--paper);
+  padding:44px 16px 46px;
+  border-top:1px solid var(--line);
+}
+.channels__inner{max-width:980px;margin:0 auto}
+.channels .sec-title{color:var(--ink);padding:0 4px;margin-bottom:18px}
+.ch-list{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:10px;
+}
+.ch{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  min-height:60px;
+  padding:14px 18px;
+  border-radius:16px;
+  background:var(--water);
+  border:1.5px solid var(--line);
+  text-decoration:none;
+  font-size:18px;font-weight:700;
+  color:var(--ink);
+  transition:transform .12s ease, border-color .12s ease, background .12s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.ch:active{transform:translateY(1px) scale(.99);border-color:var(--blue)}
+.ch__name{display:flex;align-items:center;gap:10px;min-width:0}
+.ch__dot{
+  flex:none;width:12px;height:12px;border-radius:50%;
+  background:var(--ch-color, var(--blue));
+}
+.ch__arrow{flex:none;width:22px;height:22px;color:var(--blue)}
+
+/* ---------- 푸터 ---------- */
+.foot{
+  background:var(--navy-deep);
+  color:#d7e7f8;
+  padding:30px 20px 26px;
+  font-size:15px;line-height:1.7;
+}
+.foot__inner{max-width:980px;margin:0 auto}
+.foot__brand{
+  font-family:"Do Hyeon","Pretendard",sans-serif;
+  font-size:24px;color:#fff;line-height:1.3;
+}
+.foot__en{font-size:13.5px;letter-spacing:.12em;color:var(--sky);font-weight:700}
+.foot__lines{margin-top:12px;display:flex;flex-direction:column;gap:2px}
+.foot__copy{margin-top:16px;font-size:13px;color:#9db6d0}
+
+/* ---------- 하단 고정 빠른 문의 바 ---------- */
+.quickbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  background:rgba(7,24,46,.94);
+  border-top:1px solid rgba(150,200,245,.22);
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+}
+.quickbar__inner{
+  max-width:560px;margin:0 auto;
+  display:block;
+}
+.qb{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;
+  min-height:52px;
+  padding:8px 14px;
+  border-radius:14px;
+  font-size:18px;font-weight:800;
+  text-decoration:none;line-height:1.2;
+  transition:transform .12s ease, filter .12s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.qb svg{flex:none;width:22px;height:22px}
+.qb:active{transform:translateY(2px) scale(.985);filter:brightness(.95)}
+.qb--kakao{background:var(--kakao);color:var(--kakao-ink)}
+
+/* ---------- 라이트박스 ---------- */
+.lightbox[hidden]{display:none}
+.lightbox{
+  position:fixed;inset:0;z-index:100;
+  display:flex;flex-direction:column;
+  background:rgba(4,14,28,.96);
+  color:#fff;
+  padding:calc(10px + env(safe-area-inset-top)) 12px calc(14px + env(safe-area-inset-bottom));
+  animation:lb-fade .16s ease-out;
+}
+@keyframes lb-fade{from{opacity:0}to{opacity:1}}
+.lightbox__top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;min-height:48px;
+  max-width:900px;width:100%;margin:0 auto;
+  padding:0 4px;
+}
+.lightbox__count{
+  font-size:15px;font-weight:700;letter-spacing:.04em;
+  color:#bcd4ee;font-variant-numeric:tabular-nums;
+}
+.lightbox__close,.lightbox__nav{
+  display:grid;place-items:center;
+  width:48px;height:48px;
+  border-radius:50%;border:none;
+  background:rgba(255,255,255,.14);
+  color:#fff;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.lightbox__close:active,.lightbox__nav:active{background:rgba(255,255,255,.28)}
+.lightbox__close svg,.lightbox__nav svg{width:24px;height:24px}
+.lightbox__stage{
+  position:relative;flex:1;min-height:0;
+  display:flex;align-items:center;justify-content:center;
+  padding:8px 0;
+}
+.lightbox__stage img{
+  max-width:100%;max-height:100%;
+  width:auto;height:auto;
+  object-fit:contain;
+  border-radius:10px;
+  box-shadow:0 10px 40px rgba(0,0,0,.5);
+}
+.lightbox__nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2}
+.lightbox__nav--prev{left:2px}
+.lightbox__nav--next{right:2px}
+.lightbox__cap{
+  max-width:900px;width:100%;margin:0 auto;
+  text-align:center;
+  font-size:16px;font-weight:700;line-height:1.5;
+  color:#f0f6ff;
+  padding:4px 8px 0;
+  min-height:30px;
+}
+body.lb-open{overflow:hidden}
+
+/* ---------- 넓은 화면 ---------- */
+@media (min-width:720px){
+  .hero{padding:calc(84px + env(safe-area-inset-top)) 24px 40px}
+  .hero__logo{width:168px;height:168px;border-radius:32px}
+  .hero__cta{max-width:440px}
+  .hero__cta .btn{min-height:62px}
+  .board{padding:32px 24px 12px}
+  .rows li{padding:17px 2px}
+  .rows__name{font-size:19px}
+  .rows__price{font-size:24px}
+  .shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .shot{aspect-ratio:4/3;border-radius:18px}
+  .shot--feature,.shot--wide-sm,.shot--wide-lg{grid-column:auto;aspect-ratio:4/3}
+  .ch-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .ch-list .ch:last-child{grid-column:1 / -1}
+  .foot{padding:36px 24px 30px}
+  .gallery{padding:18px 24px 54px}
+  .channels{padding:52px 24px 54px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= 히어로 ================= -->
+<header class="topbar">
+  <span class="topbar__brand">맘스카크리닝</span>
+  <span class="topbar__badge">100% 예약제</span>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__water" aria-hidden="true">
+    <svg viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice" fill="none">
+      <path d="M-40 150 C 60 90, 150 110, 250 70 S 420 20, 470 60" stroke="currentColor" stroke-opacity=".22" stroke-width="26" stroke-linecap="round"/>
+      <path d="M-30 182 C 80 130, 180 150, 290 105 S 430 62, 470 95" stroke="currentColor" stroke-opacity=".12" stroke-width="10" stroke-linecap="round"/>
+      <path d="M-50 420 C 70 360, 170 400, 270 350 S 420 300, 470 340" stroke="currentColor" stroke-opacity=".14" stroke-width="34" stroke-linecap="round"/>
+      <circle cx="330" cy="210" r="34" stroke="currentColor" stroke-opacity=".22" stroke-width="3"/>
+      <circle cx="322" cy="200" r="9" fill="currentColor" fill-opacity=".22"/>
+      <circle cx="52" cy="300" r="20" stroke="currentColor" stroke-opacity=".20" stroke-width="3"/>
+      <circle cx="360" cy="470" r="16" stroke="currentColor" stroke-opacity=".18" stroke-width="3"/>
+      <circle cx="24" cy="70" r="12" stroke="currentColor" stroke-opacity=".16" stroke-width="3"/>
+      <circle cx="390" cy="300" r="7" fill="currentColor" fill-opacity=".18"/>
+      <circle cx="192" cy="250" r="5" fill="currentColor" fill-opacity=".2"/>
+    </svg>
+  </div>
+
+  <div class="hero__inner">
+    <img class="hero__logo" src="images/logo.jpg" width="136" height="136" alt="맘스카크리닝 로고">
+    <h1 class="hero__title" id="hero-title">맘스카크리닝</h1>
+    <p class="hero__en">Mom's Car Cleaning</p>
+    <p class="hero__slogan"><em>엄마의 손길</em>로 고객님의 차를 케어합니다.</p>
+
+    <ul class="hero__meta">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        경기 고양(일산) · 파주 · 인천 · 김포 · 서울(마포)
+      </li>
+    </ul>
+
+    <div class="hero__cta">
+      <a class="btn btn--kakao" href="https://pf.kakao.com/_IWdkX/chat" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.8 1.9 5.2 4.7 6.6-.2.8-.8 2.8-.9 3.2 0 .2.1.4.4.3.4-.2 3-1.9 4.2-2.8.5.1 1.1.1 1.6.1 5.5 0 10-3.5 10-7.4S17.5 3 12 3z"/></svg>
+        카카오톡 1:1 문의
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 서비스 & 가격표 ================= -->
+<section class="board" id="price" aria-labelledby="price-title">
+  <div class="board__inner">
+    <h2 class="sec-title" id="price-title">서비스 &amp; 가격표
+      <svg class="swipe" viewBox="0 0 120 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 C 30 1, 60 1, 118 6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+    </h2>
+
+    <div class="board__group">
+      <h3>에바크리닝</h3>
+      <ul class="rows">
+        <li><span class="rows__name">현대·기아 <small>(19년 이전 차량)</small></span><span class="rows__price">80,000원~</span></li>
+        <li><span class="rows__name">현대·기아 <small>(19년 이후 차량)</small></span><span class="rows__price">90,000원~</span></li>
+        <li><span class="rows__name">삼성·쉐보레·쌍용</span><span class="rows__price">100,000원~</span></li>
+        <li><span class="rows__name">수입차</span><span class="rows__price">110,000원~</span></li>
+      </ul>
+    </div>
+
+    <div class="board__group">
+      <h3>유막제거 발수코팅</h3>
+      <ul class="rows">
+        <li><span class="rows__name">전면 유리</span><span class="rows__price">50,000원</span></li>
+        <li><span class="rows__name">전면유리 + 운전석·조수석 사이드미러</span><span class="rows__price">70,000원</span></li>
+      </ul>
+    </div>
+
+    <div class="board__group">
+      <h3>실내세차</h3>
+      <ul class="rows">
+        <li><span class="rows__name">운전석 + 조수석 시트탈거</span><span class="rows__price">100,000원~</span></li>
+      </ul>
+    </div>
+
+    <div class="board__notice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></svg>
+      <ul>
+        <li>출장비는 거리에 따라 추가될 수 있습니다.</li>
+        <li>예약 시 예약금 10,000원이 있습니다.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="board__wave" aria-hidden="true">
+    <svg viewBox="0 0 390 38" preserveAspectRatio="none"><path d="M0 26 C 60 4, 120 4, 195 20 S 330 40, 390 18 V 40 H 0 Z" fill="currentColor"/></svg>
+  </div>
+</section>
+
+<!-- ================= 실제 시공 사진 ================= -->
+<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="gallery__inner">
+    <div class="gallery__head">
+      <h2 class="sec-title" id="gallery-title">실제 시공 사진</h2>
+      <p class="gallery__hint">사진을 누르면 크게 볼 수 있습니다</p>
+    </div>
+
+    <div class="shots" id="shots">
+      <button class="shot shot--feature" type="button" data-full="images/glass_polish.jpg" data-caption="전면유리 유막제거 작업">
+        <img src="images/glass_polish.jpg" width="1000" height="750" loading="eager" alt="전면유리 유막제거 작업 모습">
+        <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        <span class="shot__cap">전면유리 유막제거 작업</span>
+      </button>
+
+      <button class="shot shot--wide-lg" type="button" data-full="images/eva_trays.jpg" data-caption="에바크리닝 후 오수 트레이 4통">
+        <img src="images/eva_trays.jpg" width="1000" height="750" loading="lazy" alt="에바크리닝 후 오수 트레이 4통">
+        <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        <span class="shot__cap">에바크리닝 후 오수 트레이 4통</span>
+      </button>
+
+      <button class="shot" type="button" data-full="images/blower_fan.jpg" data-caption="세척 완료된 블로워팬">
+        <img src="images/blower_fan.jpg" width="750" height="1000" loading="lazy" alt="세척 완료된 블로워팬">
+        <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        <span class="shot__cap">세척 완료된 블로워팬</span>
+      </button>
+
+      <button class="shot" type="button" data-full="images/headrest_leather.jpg" data-caption="헤드레스트 가죽 클리닝">
+        <img src="images/headrest_leather.jpg" width="750" height="1000" loading="lazy" alt="헤드레스트 가죽 클리닝">
+        <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        <span class="shot__cap">헤드레스트 가죽 클리닝</span>
+      </button>
+
+      <button class="shot" type="button" data-full="images/wet_vac_tank.jpg" data-caption="습식 청소기 오수통">
+        <img src="images/wet_vac_tank.jpg" width="750" height="1000" loading="lazy" alt="습식 청소기 오수통">
+        <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        <span class="shot__cap">습식 청소기 오수통</span>
+      </button>
+
+      <button class="shot shot--wide-sm" type="button" data-full="images/blower_resistor.jpg" data-caption="에바크리닝 블로워저항 탈거">
+        <img src="images/blower_resistor.jpg" width="1000" height="750" loading="lazy" alt="에바크리닝 블로워저항 탈거">
+        <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.5v5M8.5 11h5"/></svg></span>
+        <span class="shot__cap">에바크리닝 블로워저항 탈거</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 채널 안내 ================= -->
+<section class="channels" id="channels" aria-labelledby="channels-title">
+  <div class="channels__inner">
+    <h2 class="sec-title" id="channels-title">채널 안내</h2>
+    <div class="ch-list">
+      <a class="ch" href="https://pf.kakao.com/_IWdkX" target="_blank" rel="noopener">
+        <span class="ch__name"><span class="ch__dot" style="--ch-color:#e0c400"></span>카카오톡 채널</span>
+        <svg class="ch__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8.5 7H17v8.5"/></svg>
+      </a>
+      <a class="ch" href="https://www.daangn.com/kr/local-profile/3dhd5tsds3ui/" target="_blank" rel="noopener">
+        <span class="ch__name"><span class="ch__dot" style="--ch-color:#ff6f0f"></span>당근 비즈프로필</span>
+        <svg class="ch__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8.5 7H17v8.5"/></svg>
+      </a>
+      <a class="ch" href="https://m.blog.naver.com/moms_car_cleaning" target="_blank" rel="noopener">
+        <span class="ch__name"><span class="ch__dot" style="--ch-color:#03c75a"></span>네이버 블로그</span>
+        <svg class="ch__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8.5 7H17v8.5"/></svg>
+      </a>
+      <a class="ch" href="https://www.youtube.com/channel/UC43z8YxSajwxL6IvF2j5aeA" target="_blank" rel="noopener">
+        <span class="ch__name"><span class="ch__dot" style="--ch-color:#ff2d2d"></span>유튜브</span>
+        <svg class="ch__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8.5 7H17v8.5"/></svg>
+      </a>
+      <a class="ch" href="https://www.instagram.com/moms_car_cleaning" target="_blank" rel="noopener">
+        <span class="ch__name"><span class="ch__dot" style="--ch-color:#c837ab"></span>인스타그램</span>
+        <svg class="ch__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8.5 7H17v8.5"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 푸터 ================= -->
+<footer class="foot">
+  <div class="foot__inner">
+    <p class="foot__brand">맘스카크리닝</p>
+    <p class="foot__en">MOM'S CAR CLEANING</p>
+    <div class="foot__lines">
+      <span>엄마의 손길로 고객님의 차를 케어합니다.</span>
+      <span>경기 고양(일산) · 파주 · 인천 · 김포 · 서울(마포)</span>
+      <span>100% 예약제</span>
+    </div>
+    <p class="foot__copy">© 2026 맘스카크리닝</p>
+  </div>
+</footer>
+
+<!-- ================= 하단 고정 빠른 문의 바 ================= -->
+<nav class="quickbar" aria-label="빠른 문의">
+  <div class="quickbar__inner">
+    <a class="qb qb--kakao" href="https://pf.kakao.com/_IWdkX/chat" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.8 1.9 5.2 4.7 6.6-.2.8-.8 2.8-.9 3.2 0 .2.1.4.4.3.4-.2 3-1.9 4.2-2.8.5.1 1.1.1 1.6.1 5.5 0 10-3.5 10-7.4S17.5 3 12 3z"/></svg>
+      카카오톡 1:1 상담하기
+    </a>
+  </div>
+</nav>
+
+<!-- ================= 라이트박스 ================= -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="시공 사진 크게 보기" hidden>
+  <div class="lightbox__top">
+    <span class="lightbox__count" id="lb-count" aria-live="polite"></span>
+    <button class="lightbox__close" id="lb-close" type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="lightbox__stage" id="lb-stage">
+    <button class="lightbox__nav lightbox__nav--prev" id="lb-prev" type="button" aria-label="이전 사진">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <img id="lb-img" alt="">
+    <button class="lightbox__nav lightbox__nav--next" id="lb-next" type="button" aria-label="다음 사진">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+  <p class="lightbox__cap" id="lb-cap"></p>
+</div>
+
+<script>
+(function(){
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  var box = document.getElementById('lightbox');
+  var img = document.getElementById('lb-img');
+  var cap = document.getElementById('lb-cap');
+  var count = document.getElementById('lb-count');
+  var stage = document.getElementById('lb-stage');
+  var btnClose = document.getElementById('lb-close');
+  var btnPrev = document.getElementById('lb-prev');
+  var btnNext = document.getElementById('lb-next');
+  var cur = 0;
+  var lastFocus = null;
+
+  function show(i){
+    cur = (i + shots.length) % shots.length;
+    var s = shots[cur];
+    var thumb = s.querySelector('img');
+    img.src = s.getAttribute('data-full');
+    img.alt = thumb ? thumb.alt : '';
+    cap.textContent = s.getAttribute('data-caption') || '';
+    count.textContent = (cur + 1) + ' / ' + shots.length;
+  }
+  function open(i){
+    lastFocus = document.activeElement;
+    show(i);
+    box.hidden = false;
+    document.body.classList.add('lb-open');
+    btnClose.focus();
+  }
+  function close(){
+    box.hidden = true;
+    document.body.classList.remove('lb-open');
+    img.removeAttribute('src');
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+
+  shots.forEach(function(s, i){
+    s.addEventListener('click', function(){ open(i); });
+  });
+  btnClose.addEventListener('click', close);
+  btnPrev.addEventListener('click', function(){ show(cur - 1); });
+  btnNext.addEventListener('click', function(){ show(cur + 1); });
+  box.addEventListener('click', function(e){ if (e.target === box) close(); });
+
+  document.addEventListener('keydown', function(e){
+    if (box.hidden) return;
+    if (e.key === 'Escape'){ close(); return; }
+    if (e.key === 'ArrowLeft'){ show(cur - 1); return; }
+    if (e.key === 'ArrowRight'){ show(cur + 1); return; }
+    if (e.key === 'Tab'){
+      var f = [btnClose, btnPrev, btnNext];
+      var idx = f.indexOf(document.activeElement);
+      e.preventDefault();
+      if (e.shiftKey) idx = (idx <= 0 ? f.length : idx) - 1;
+      else idx = (idx >= f.length - 1 || idx === -1) ? 0 : idx + 1;
+      f[idx].focus();
+    }
+  });
+
+  var sx = null;
+  stage.addEventListener('touchstart', function(e){
+    if (e.touches.length === 1) sx = e.touches[0].clientX;
+  }, {passive:true});
+  stage.addEventListener('touchend', function(e){
+    if (sx === null) return;
+    var dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 48) show(cur + (dx < 0 ? 1 : -1));
+    sx = null;
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
